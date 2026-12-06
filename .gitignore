@@ -1,0 +1,21 @@
+# Compilación y dependencias
+[Bb]in/
+[Oo]bj/
+publish/
+packages/
+
+# Editores (Visual Studio, Rider, VS Code)
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Secretos y entorno local
+.env
+appsettings.Development.json
+secrets.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
