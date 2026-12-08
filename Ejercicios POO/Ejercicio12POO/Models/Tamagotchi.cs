@@ -4,7 +4,7 @@ using static System.Console;
 public class Tamagotchi
 {
     //Estado
-    public string _nombre { get; }
+    public string _nombre { get;}
     private int _hambre;
     private int _felicidad;
     
