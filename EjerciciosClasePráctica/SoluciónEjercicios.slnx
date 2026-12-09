@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="EjercicioCuentaBancariaConClases/EjercicioCuentaBancariaConClases.csproj" />
+  <Project Path="EjercicioGasolineraPOO/EjercicioGasolineraPOO.csproj" />
   <Project Path="EjercicioMoscaConClases/EjercicioMoscaConClases.csproj" />
   <Project Path="EjercicioParkingConClases/EjercicioParkingConClases.csproj" />
 </Solution>
