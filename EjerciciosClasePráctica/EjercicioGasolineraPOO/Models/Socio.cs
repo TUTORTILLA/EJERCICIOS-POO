@@ -42,6 +42,7 @@ public class Socio
 
     public override string ToString() =>
         $"Cuenta de {Titular}\nSaldo: {Saldo}\n Litros acumulados: {LitrosAcumulados}\nTipo de Vehículo: {TipoVehiculo}\nFecha de nacimiento: {FechaNacimiento}";
+    
 
-
+    
 }

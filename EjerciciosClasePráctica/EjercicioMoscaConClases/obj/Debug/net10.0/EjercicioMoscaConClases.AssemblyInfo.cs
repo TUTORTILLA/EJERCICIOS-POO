@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EjercicioMoscaConClases")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+acbf2f926228878c58a14f1eb95ed2336c885bae")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+088e4c142556135247368c34d87ea9206eeb1d39")]
 [assembly: System.Reflection.AssemblyProductAttribute("EjercicioMoscaConClases")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EjercicioMoscaConClases")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
